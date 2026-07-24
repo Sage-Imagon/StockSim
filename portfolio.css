@@ -1,0 +1,834 @@
+/* ==========================================
+        STOCKSIM PORTFOLIO CSS
+========================================== */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+
+body{
+
+    background:#08111f;
+    color:white;
+
+}
+
+
+
+
+
+/* ==========================================
+        NAVBAR
+========================================== */
+
+
+.navbar{
+
+    width:100%;
+    padding:20px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#050b16;
+
+    position:sticky;
+    top:0;
+
+    z-index:100;
+
+}
+
+
+
+.navbar h2{
+
+    color:#00d9ff;
+    font-size:28px;
+
+}
+
+
+
+.navbar nav{
+
+    display:flex;
+    gap:30px;
+
+}
+
+
+
+.navbar a{
+
+    text-decoration:none;
+    color:white;
+
+    transition:.3s;
+
+}
+
+
+
+.navbar a:hover,
+.navbar .active{
+
+    color:#00ff90;
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+        HERO
+========================================== */
+
+
+.hero{
+
+
+    min-height:50vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:50px 10%;
+
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #08111f,
+    #132746
+    );
+
+
+}
+
+
+
+.hero h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.hero p{
+
+    max-width:700px;
+
+    color:#b8c5d6;
+
+    font-size:18px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.hero-btn{
+
+    text-decoration:none;
+
+    background:#00d9ff;
+
+    color:#000;
+
+    padding:14px 35px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+
+.hero-btn:hover{
+
+    background:#00ff90;
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================
+        SUMMARY CARDS
+========================================== */
+
+
+.summary-section{
+
+
+    padding:60px 10%;
+
+
+    display:grid;
+
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+
+    gap:25px;
+
+
+}
+
+
+
+.summary-card{
+
+
+    background:#14243d;
+
+
+    padding:30px;
+
+
+    border-radius:20px;
+
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.3);
+
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.summary-card:hover{
+
+
+    transform:translateY(-8px);
+
+
+}
+
+
+
+.summary-card h3{
+
+
+    color:#b8c5d6;
+
+}
+
+
+
+.summary-card h2{
+
+
+    margin-top:15px;
+
+    font-size:32px;
+
+    color:#00d9ff;
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================
+        TABLE
+========================================== */
+
+
+.table-section{
+
+
+    padding:60px 5%;
+
+    overflow-x:auto;
+
+
+}
+
+
+
+.table-section h2{
+
+
+    font-size:35px;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+table{
+
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#101d34;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+
+}
+
+
+
+th{
+
+
+    padding:18px;
+
+    background:#14243d;
+
+    text-align:left;
+
+
+}
+
+
+
+td{
+
+
+    padding:18px;
+
+
+    border-bottom:
+
+    1px solid rgba(255,255,255,.08);
+
+
+}
+
+
+
+tr:hover{
+
+
+    background:
+
+    rgba(0,217,255,.06);
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================
+        PROFIT COLORS
+========================================== */
+
+
+.green{
+
+
+    color:#00ff90;
+
+
+}
+
+
+
+.red{
+
+
+    color:#ff4d6d;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+        SELL BUTTON
+========================================== */
+
+
+.sell-btn{
+
+
+    background:#ff4d6d;
+
+
+    color:white;
+
+
+    border:none;
+
+
+    padding:10px 25px;
+
+
+    border-radius:30px;
+
+
+    cursor:pointer;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+.sell-btn:hover{
+
+
+    background:#ff758f;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================
+        ALLOCATION
+========================================== */
+
+
+.allocation{
+
+
+    padding:60px 10%;
+
+
+}
+
+
+
+.allocation h2{
+
+
+    font-size:35px;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+#allocation{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(200px,1fr));
+
+
+    gap:25px;
+
+
+}
+
+
+
+.allocation-card{
+
+
+    background:#14243d;
+
+
+    padding:30px;
+
+
+    text-align:center;
+
+
+    border-radius:20px;
+
+
+}
+
+
+
+.allocation-card span{
+
+
+    display:block;
+
+
+    margin-top:15px;
+
+
+    font-size:30px;
+
+
+    color:#00d9ff;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+        TRANSACTIONS
+========================================== */
+
+
+.transactions{
+
+
+    padding:60px 10%;
+
+
+}
+
+
+
+.transactions h2{
+
+
+    font-size:35px;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+#transactionList{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+
+    gap:25px;
+
+
+}
+
+
+
+.transaction-card{
+
+
+    background:#14243d;
+
+
+    padding:25px;
+
+
+    border-radius:20px;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+        FOOTER
+========================================== */
+
+
+footer{
+
+
+    background:#050b16;
+
+
+    text-align:center;
+
+
+    padding:40px;
+
+
+    margin-top:50px;
+
+
+}
+
+
+
+footer h2{
+
+
+    color:#00d9ff;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================
+        FLOATING BUTTONS
+========================================== */
+
+
+.floating-buttons{
+
+
+    position:fixed;
+
+
+    right:30px;
+
+
+    bottom:30px;
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:15px;
+
+
+}
+
+
+
+.floating-btn{
+
+
+    height:55px;
+
+
+    width:55px;
+
+
+    border-radius:50%;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    background:#00d9ff;
+
+
+    color:black;
+
+
+    text-decoration:none;
+
+
+    border:none;
+
+
+    cursor:pointer;
+
+
+    font-size:22px;
+
+
+}
+
+
+
+#topBtn{
+
+
+    opacity:0;
+
+
+    pointer-events:none;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+#topBtn.show{
+
+
+    opacity:1;
+
+
+    pointer-events:auto;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================
+        MOBILE RESPONSIVE
+========================================== */
+
+
+@media(max-width:900px){
+
+
+.navbar{
+
+
+    flex-direction:column;
+
+
+    gap:20px;
+
+
+}
+
+
+
+.navbar nav{
+
+
+    flex-wrap:wrap;
+
+
+    justify-content:center;
+
+
+}
+
+
+
+.hero h1{
+
+
+    font-size:38px;
+
+
+}
+
+
+}
+
+
+
+
+@media(max-width:600px){
+
+
+.hero h1{
+
+
+    font-size:30px;
+
+
+}
+
+
+
+.summary-section{
+
+
+    padding:40px 5%;
+
+
+}
+
+
+}

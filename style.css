@@ -1,0 +1,235 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0b1220;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Ticker */
+
+.ticker{
+    width:100%;
+    background:#08111f;
+    overflow:hidden;
+    padding:10px 0;
+    border-bottom:1px solid #1b2c46;
+}
+
+.ticker-content{
+    display:inline-block;
+    white-space:nowrap;
+    animation:scroll 20s linear infinite;
+}
+
+.ticker-content span{
+    margin-right:80px;
+    color:#00ff90;
+    font-weight:bold;
+}
+
+@keyframes scroll{
+
+    from{
+        transform:translateX(100%);
+    }
+
+    to{
+        transform:translateX(-100%);
+    }
+
+}
+
+/* Header */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+
+}
+
+.logo{
+
+    font-size:28px;
+    font-weight:bold;
+    color:#00d9ff;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:#00d9ff;
+
+}
+
+/* Hero */
+
+.hero{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px;
+    min-height:70vh;
+
+}
+
+.hero-text{
+
+    width:50%;
+
+}
+
+.hero-text h1{
+
+    font-size:60px;
+    margin-bottom:20px;
+    line-height:1.2;
+
+}
+
+.hero-text p{
+
+    color:#b6c2d0;
+    font-size:18px;
+    margin-bottom:30px;
+    line-height:1.8;
+
+}
+
+button{
+
+    padding:15px 35px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background:#00d9ff;
+    color:black;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* Graph */
+
+.graph{
+
+    width:550px;
+    height:350px;
+    background:#111c30;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,255,255,.2);
+    padding:20px;
+
+}
+
+canvas{
+
+    width:100%;
+    height:100%;
+
+}
+
+/* Cards */
+
+.stats{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    padding:50px 80px;
+
+}
+
+.card{
+
+    background:#111c30;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card h2{
+
+    color:#00ff90;
+    font-size:38px;
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:#b6c2d0;
+
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column;
+text-align:center;
+
+}
+
+.hero-text{
+
+width:100%;
+
+}
+
+.graph{
+
+margin-top:40px;
+width:100%;
+
+}
+
+.stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+header{
+
+padding:20px;
+flex-direction:column;
+gap:20px;
+
+}
+
+}

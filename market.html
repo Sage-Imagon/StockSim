@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+
+<meta charset="UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>
+Markets | StockSim
+</title>
+
+
+
+<link rel="stylesheet" href="market.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- ==========================
+        NAVBAR
+========================== -->
+
+
+<header class="navbar">
+
+
+<h2>
+📈 StockSim
+</h2>
+
+
+
+<nav>
+
+
+<a href="../index.html">
+Home
+</a>
+
+
+<a href="../About Page/about.html">
+About
+</a>
+
+
+<a href="market.html" class="active">
+Markets
+</a>
+
+
+<a href="../Portfolio/portfolio.html">
+Portfolio
+</a>
+
+
+
+
+</nav>
+
+
+</header>
+
+
+
+
+
+
+
+
+<!-- ==========================
+        HERO
+========================== -->
+
+
+<section class="hero">
+
+
+<h1>
+
+Experience The Stock Market
+
+</h1>
+
+
+
+<p>
+
+Buy virtual stocks, track performance,
+and learn investing without risking real money.
+
+</p>
+
+
+
+<a href="#marketTable"
+class="hero-btn">
+
+Explore Markets
+
+</a>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+        SEARCH
+========================== -->
+
+
+<section class="search-section">
+
+
+<input id="searchBox"
+
+type="text"
+
+placeholder="🔍 Search company, symbol or sector...">
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+        MARKET INDEX
+========================== -->
+
+
+<section class="indices">
+
+
+<div class="index-card">
+
+<h3>
+
+NIFTY 50
+
+</h3>
+
+
+<h2>
+
+25384.20
+
+</h2>
+
+
+<p class="green">
+
+▲ +1.25%
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="index-card">
+
+<h3>
+
+SENSEX
+
+</h3>
+
+
+<h2>
+
+83214.60
+
+</h2>
+
+
+<p class="green">
+
+▲ +0.82%
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="index-card">
+
+<h3>
+
+NASDAQ
+
+</h3>
+
+
+<h2>
+
+21315.47
+
+</h2>
+
+
+<p class="red">
+
+▼ -0.45%
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="index-card">
+
+<h3>
+
+S&P 500
+
+</h3>
+
+
+<h2>
+
+6455.19
+
+</h2>
+
+
+<p class="green">
+
+▲ +0.60%
+
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+        STOCK TABLE
+========================== -->
+
+
+<section class="table-section"
+id="marketTable">
+
+
+<h2>
+
+Global Stock Market
+
+</h2>
+
+
+
+
+
+<table id="stockTable">
+
+
+<thead>
+
+
+<tr>
+
+
+<th>
+Company
+</th>
+
+
+<th>
+Symbol
+</th>
+
+
+<th>
+Sector
+</th>
+
+
+<th>
+Price
+</th>
+
+
+<th>
+Change
+</th>
+
+
+<th>
+Market Cap
+</th>
+
+
+<th>
+Volume
+</th>
+
+
+<th>
+Action
+</th>
+
+
+
+</tr>
+
+
+</thead>
+
+
+
+
+
+<tbody>
+    <!-- ==========================
+        INDIAN STOCKS
+========================== -->
+
+
+<tr>
+
+<td>
+Reliance Industries
+</td>
+
+<td>
+RELIANCE
+</td>
+
+<td>
+Energy
+</td>
+
+<td>
+₹2950.40
+</td>
+
+<td class="green">
+▲ +2.14%
+</td>
+
+<td>
+₹20.1T
+</td>
+
+<td>
+8.6M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Reliance Industries','RELIANCE',2950.40)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>
+Tata Consultancy Services
+</td>
+
+<td>
+TCS
+</td>
+
+<td>
+Information Technology
+</td>
+
+<td>
+₹4025.80
+</td>
+
+<td class="green">
+▲ +1.43%
+</td>
+
+<td>
+₹14.5T
+</td>
+
+<td>
+2.4M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Tata Consultancy Services','TCS',4025.80)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>
+Infosys
+</td>
+
+<td>
+INFY
+</td>
+
+<td>
+Information Technology
+</td>
+
+<td>
+₹1712.25
+</td>
+
+<td class="red">
+▼ -0.82%
+</td>
+
+<td>
+₹7.2T
+</td>
+
+<td>
+5.7M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Infosys','INFY',1712.25)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+<td>
+HDFC Bank
+</td>
+
+<td>
+HDFCBANK
+</td>
+
+<td>
+Banking
+</td>
+
+<td>
+₹1765.10
+</td>
+
+<td class="green">
+▲ +0.94%
+</td>
+
+<td>
+₹13.6T
+</td>
+
+<td>
+4.1M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('HDFC Bank','HDFCBANK',1765.10)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+<td>
+ICICI Bank
+</td>
+
+<td>
+ICICIBANK
+</td>
+
+<td>
+Banking
+</td>
+
+<td>
+₹1290.40
+</td>
+
+<td class="green">
+▲ +0.58%
+</td>
+
+<td>
+₹9.2T
+</td>
+
+<td>
+3.5M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('ICICI Bank','ICICIBANK',1290.40)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+
+<tr>
+
+<td>
+State Bank of India
+</td>
+
+<td>
+SBI
+</td>
+
+<td>
+Public Banking
+</td>
+
+<td>
+₹865.75
+</td>
+
+<td class="red">
+▼ -0.36%
+</td>
+
+<td>
+₹7.7T
+</td>
+
+<td>
+6.2M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('State Bank of India','SBI',865.75)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+
+
+<!-- ==========================
+        GLOBAL STOCKS
+========================== -->
+
+
+
+<tr>
+
+<td>
+Apple
+</td>
+
+<td>
+AAPL
+</td>
+
+<td>
+Technology
+</td>
+
+<td>
+$212.64
+</td>
+
+<td class="green">
+▲ +2.87%
+</td>
+
+<td>
+$3.18T
+</td>
+
+<td>
+58.4M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Apple','AAPL',212.64)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+
+<tr>
+
+<td>
+Microsoft
+</td>
+
+<td>
+MSFT
+</td>
+
+<td>
+Technology
+</td>
+
+<td>
+$518.92
+</td>
+
+<td class="green">
+▲ +2.51%
+</td>
+
+<td>
+$3.85T
+</td>
+
+<td>
+24.1M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Microsoft','MSFT',518.92)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+
+<tr>
+
+<td>
+Amazon
+</td>
+
+<td>
+AMZN
+</td>
+
+<td>
+E-Commerce
+</td>
+
+<td>
+$248.36
+</td>
+
+<td class="green">
+▲ +1.82%
+</td>
+
+<td>
+$2.71T
+</td>
+
+<td>
+41.3M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Amazon','AMZN',248.36)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+
+<tr>
+
+<td>
+Tesla
+</td>
+
+<td>
+TSLA
+</td>
+
+<td>
+Automobile
+</td>
+
+<td>
+$329.42
+</td>
+
+<td class="green">
+▲ +4.75%
+</td>
+
+<td>
+$1.06T
+</td>
+
+<td>
+78.9M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Tesla','TSLA',329.42)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+
+<tr>
+
+<td>
+NVIDIA
+</td>
+
+<td>
+NVDA
+</td>
+
+<td>
+Semiconductors
+</td>
+
+<td>
+$185.72
+</td>
+
+<td class="green">
+▲ +5.86%
+</td>
+
+<td>
+$4.52T
+</td>
+
+<td>
+69.4M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('NVIDIA','NVDA',185.72)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+
+<tr>
+
+<td>
+Netflix
+</td>
+
+<td>
+NFLX
+</td>
+
+<td>
+Entertainment
+</td>
+
+<td>
+$1288.41
+</td>
+
+<td class="red">
+▼ -2.67%
+</td>
+
+<td>
+$547B
+</td>
+
+<td>
+5.1M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Netflix','NFLX',1288.41)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+<td>
+AMD
+</td>
+
+<td>
+AMD
+</td>
+
+<td>
+Semiconductors
+</td>
+
+<td>
+$174.52
+</td>
+
+<td class="red">
+▼ -2.05%
+</td>
+
+<td>
+$283B
+</td>
+
+<td>
+36.8M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('AMD','AMD',174.52)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+<td>
+Intel
+</td>
+
+<td>
+INTC
+</td>
+
+<td>
+Semiconductors
+</td>
+
+<td>
+$27.84
+</td>
+
+<td class="red">
+▼ -3.52%
+</td>
+
+<td>
+$121B
+</td>
+
+<td>
+47.9M
+</td>
+
+<td>
+
+<button class="buy-btn"
+onclick="buyStock('Intel','INTC',27.84)">
+
+Buy
+
+</button>
+
+</td>
+
+</tr>
+<!-- ==========================
+        END TABLE
+========================== -->
+
+
+</tbody>
+
+
+</table>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+        TOP GAINERS
+========================== -->
+
+
+<section class="watchlist">
+
+
+<h2>
+
+🔥 Top Gainers
+
+</h2>
+
+
+
+<div class="watch-grid">
+
+
+
+<div class="watch-card">
+
+NVIDIA
+
+<br>
+
+<span class="green">
+
++5.86%
+
+</span>
+
+</div>
+
+
+
+
+
+<div class="watch-card">
+
+Tesla
+
+<br>
+
+<span class="green">
+
++4.75%
+
+</span>
+
+</div>
+
+
+
+
+
+<div class="watch-card">
+
+Reliance
+
+<br>
+
+<span class="green">
+
++2.14%
+
+</span>
+
+</div>
+
+
+
+
+
+<div class="watch-card">
+
+Apple
+
+<br>
+
+<span class="green">
+
++2.87%
+
+</span>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+        TOP LOSERS
+========================== -->
+
+
+<section class="watchlist">
+
+
+<h2>
+
+📉 Top Losers
+
+</h2>
+
+
+
+<div class="watch-grid">
+
+
+
+<div class="watch-card">
+
+Intel
+
+<br>
+
+<span class="red">
+
+-3.52%
+
+</span>
+
+</div>
+
+
+
+
+
+<div class="watch-card">
+
+Netflix
+
+<br>
+
+<span class="red">
+
+-2.67%
+
+</span>
+
+</div>
+
+
+
+
+
+<div class="watch-card">
+
+AMD
+
+<br>
+
+<span class="red">
+
+-2.05%
+
+</span>
+
+</div>
+
+
+
+
+
+<div class="watch-card">
+
+Infosys
+
+<br>
+
+<span class="red">
+
+-0.82%
+
+</span>
+
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+        FOOTER
+========================== -->
+
+
+<footer>
+
+
+<h2>
+
+📈 StockSim
+
+</h2>
+
+
+
+<p>
+
+Learn Today. Invest Tomorrow.
+
+</p>
+
+
+
+<br>
+
+
+
+<p>
+
+© 2026 StockSim |
+
+Designed & Developed by
+
+<strong>
+
+Purv Modi
+
+</strong>
+
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+        FLOATING BUTTONS
+========================== -->
+
+
+<div class="floating-buttons">
+
+
+<a href="../index.html"
+class="floating-btn"
+title="Home">
+
+🏠
+
+</a>
+
+
+
+
+
+<button id="topBtn"
+class="floating-btn"
+title="Go Top">
+
+⬆️
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+        JAVASCRIPT
+========================== -->
+
+
+<script src="market.js"></script>
+
+
+
+
+</body>
+
+
+</html>
